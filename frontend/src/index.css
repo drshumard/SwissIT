@@ -112,4 +112,13 @@ code {
         border-top-color: inherit;
         border-bottom-color: inherit;
     }
+    
+    /* Hide Emergent badge */
+    div[style*="position: fixed"][style*="bottom"],
+    div[style*="position: fixed"][style*="right"],
+    a[href*="emergent"] {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+    }
 }
