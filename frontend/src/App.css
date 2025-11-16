@@ -596,6 +596,17 @@ button[role="combobox"] {
   color: var(--color-text-primary);
 }
 
+/* ========== HIDE EMERGENT BADGE ========== */
+div[style*="position: fixed"][style*="bottom: 20px"][style*="right: 20px"],
+div[style*="position: fixed"][style*="bottom"][style*="right"][style*="z-index"],
+a[href*="emergentagent.com"],
+div:has(> a[href*="emergentagent.com"]) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
 /* ========== RESPONSIVE ========== */
 @media (max-width: 1200px) {
   .tools-grid {
