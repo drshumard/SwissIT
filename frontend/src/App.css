@@ -597,14 +597,24 @@ button[role="combobox"] {
 }
 
 /* ========== HIDE EMERGENT BADGE ========== */
-div[style*="position: fixed"][style*="bottom: 20px"][style*="right: 20px"],
-div[style*="position: fixed"][style*="bottom"][style*="right"][style*="z-index"],
+/* Hide any element with Emergent branding */
+div[style*="position: fixed"][style*="bottom"][style*="right"],
+div[style*="position: fixed"][style*="right"][style*="bottom"],
 a[href*="emergentagent.com"],
-div:has(> a[href*="emergentagent.com"]) {
+a[href*="emergent"],
+div:has(> a[href*="emergentagent.com"]),
+div:has(> a[href*="emergent"]),
+[class*="emergent"],
+[id*="emergent"],
+*[style*="z-index: 9999"][style*="position: fixed"],
+*[style*="position: fixed"][style*="z-index: 9999"] {
   display: none !important;
   visibility: hidden !important;
   opacity: 0 !important;
   pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
 }
 
 /* ========== RESPONSIVE ========== */
