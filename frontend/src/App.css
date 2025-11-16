@@ -315,14 +315,16 @@ body {
   align-items: center;
   gap: 0.75rem;
   padding: 0.625rem;
-  background: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.5);
   backdrop-filter: blur(10px);
   border-radius: 10px;
-  border: 1px solid var(--color-glass-border);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
 .dark .switch-container {
-  background: rgba(44, 44, 46, 0.3);
+  background: rgba(44, 44, 46, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .switch-container label {
@@ -332,18 +334,32 @@ body {
 }
 
 button[role="switch"] {
-  background: rgba(255, 255, 255, 0.5) !important;
+  background: rgba(200, 200, 210, 0.4) !important;
   backdrop-filter: blur(10px) !important;
-  border: 1px solid var(--color-glass-border) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.2s ease !important;
 }
 
 button[role="switch"][data-state="checked"] {
-  background: var(--color-accent-green) !important;
+  background: linear-gradient(135deg, var(--color-accent-green), var(--color-accent-blue)) !important;
+  border: 1px solid rgba(140, 193, 142, 0.3) !important;
+  box-shadow: 0 0 10px rgba(140, 193, 142, 0.3) !important;
 }
 
 button[role="switch"] span {
-  background: white !important;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%) !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
+  transition: all 0.2s ease !important;
+}
+
+.dark button[role="switch"] {
+  background: rgba(60, 60, 70, 0.5) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.dark button[role="switch"] span {
+  background: linear-gradient(135deg, #2c2c2e 0%, #1c1c1e 100%) !important;
 }
 
 /* ========== SLIDER (GLASS STYLE) ========== */
